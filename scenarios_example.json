@@ -1,0 +1,29 @@
+{
+  "scenarios": [
+    {
+      "name": "work",
+      "apps": [
+        {
+          "path": "C:\\Windows\\System32\\notepad.exe",
+          "arguments": null,
+          "delay_seconds": 0
+        },
+        {
+          "path": "C:\\Windows\\System32\\calc.exe",
+          "arguments": null,
+          "delay_seconds": 2
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "apps": [
+        {
+          "path": "C:\\Windows\\explorer.exe",
+          "arguments": "https://discord.com",
+          "delay_seconds": 0
+        }
+      ]
+    }
+  ]
+}
