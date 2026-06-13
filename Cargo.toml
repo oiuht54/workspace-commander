@@ -1,0 +1,20 @@
+[package]
+name = "workspace-commander"
+version = "0.1.0"
+edition = "2021"
+authors = ["Professional Universal Software Developer"]
+description = "High-performance, zero-overhead GUI-less workspace manager using Windows Job Objects"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+lnk = "0.5"
+windows-sys = { version = "0.52", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Threading",
+    "Win32_System_JobObjects",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_SystemServices",
+    "Win32_System_SystemInformation"
+] }

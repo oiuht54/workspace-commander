@@ -1,0 +1,37 @@
+# --- Rust Specific ---
+# Игнорируем папку сборки и артефакты компиляции
+/target/
+
+# Cargo.lock рекомендуется коммитить для бинарных приложений (applications),
+# чтобы гарантировать идентичность сборки на всех машинах.
+# Если вы хотите жестко зафиксировать версии зависимостей, оставьте строку ниже закомментированной.
+# Cargo.lock
+
+# --- Local Configurations & Logs ---
+# Игнорируем рабочий файл конфигурации, содержащий ваши личные пути к файлам
+/scenarios.json
+
+# Игнорируем файл логов, создаваемый демоном во время работы
+/workspace-commander.log
+
+# --- IDE and Editors ---
+# VS Code
+.vscode/
+!.vscode/extensions.json
+.ai-bridge
+_ConvertedToTxt
+
+
+# JetBrains (IntelliJ, CLion, RustRover)
+.idea/
+*.iml
+
+# Резервные копии редакторов
+*.bak
+*.rs.bk
+
+# --- OS Specific ---
+# Временные файлы Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
